@@ -1,0 +1,18 @@
+.tpl-container {
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background-color: #f6f6f8;
+  padding: 24px 20px 96px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.tpl-logout-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
